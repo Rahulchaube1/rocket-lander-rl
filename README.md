@@ -9,6 +9,8 @@
 [![NumPy Only](https://img.shields.io/badge/dependencies-NumPy%20only-013243.svg)](https://numpy.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Rahulchaube1)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/rahulchaube)
 
 </div>
 
@@ -223,6 +225,35 @@ Contributions of all sizes are welcome! Check out [CONTRIBUTING.md](CONTRIBUTING
 ## 🤝 Contributing
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before submitting a pull request. If you find this project useful for learning RL from first principles, consider giving it a ⭐!
+
+---
+
+## 👨‍💻 Author, Follow & Support
+
+Built by **Rahul Chaube** (Founder, [EverestQ](https://www.everestqai.com/)). Follow along for more from-scratch AI/ML systems, RL runtimes, and open-source developer tools:
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Rahulchaube1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rahulchaube1)
+[![X (Twitter)](https://img.shields.io/badge/X-@RahulChaube__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RahulChaube_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul_Chaube-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulchaube1/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rahulchaube1.com-0284c7?style=for-the-badge&logo=safari&logoColor=white)](https://www.rahulchaube1.com/)
+[![EverestQ](https://img.shields.io/badge/EverestQ-everestqai.com-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://www.everestqai.com/)
+
+</div>
+
+### ☕ Support This Open-Source Work
+
+If this project helped you learn RL from scratch or inspired your own work, you can support future open-source releases:
+
+<div align="center">
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/rahulchaube)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Rahulchaube1)
+
+</div>
+
+---
 
 ## 📄 License
 
